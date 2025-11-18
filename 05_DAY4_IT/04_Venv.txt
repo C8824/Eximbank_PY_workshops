@@ -1,0 +1,18 @@
+:: 1. Create a virtual environment named "venv"
+python -m venv venv
+
+:: 2. Activate the virtual environment
+.\venv\Scripts\activate.bat
+
+:: 3. Upgrade pip
+python -m pip install --upgrade pip
+
+:: 4. Install packages (example: pyodbc, pandas, matplotlib)
+pip install pyodbc pandas matplotlib
+
+:: 5. Store installed packages information to requirements.txt
+pip freeze > requirements.txt
+
+:: 6. Install packages from requirements.txt
+pip install -r requirements.txt
+

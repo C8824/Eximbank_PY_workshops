@@ -1,0 +1,9 @@
+pyinstaller --onefile main.py
+
+If we have multiple files in one project, e.g.:
+
+- main.py
+- helper.py
+- anotherFile.py
+
+pyinstaller --onefile main.py will recursively package all imports inside the main.py into one executable file.
